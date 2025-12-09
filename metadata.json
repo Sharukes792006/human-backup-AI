@@ -1,0 +1,7 @@
+{
+  "name": "Human Backup – AI Personality Clone",
+  "description": "An AI system that preserves a person’s thinking style, voice, and writing personality. It learns from text and chat logs to generate responses like that person, creating a 'digital twin' you can interact with.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
